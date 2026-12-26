@@ -1,0 +1,12 @@
+NetSim Pro 3 | Third-party notices
+
+The simulator is written in Python. A small C# launcher loads the local application and its runtime in a fresh temporary directory and removes it on exit. The launcher requires Windows x64 with .NET Framework 4.8. No network connection or administrator privileges are used by the simulator.
+
+Components of the optional Windows build (the source repository does not bundle the runtime)
+CPython 3.12.10 for Windows, Python Software Foundation license and accompanying notices in Python-LICENSE.txt (LICENSE.txt in the extracted runtime). https://www.python.org/downloads/release/python-31210/
+Qt 6.12.0, PySide6 Essentials and Shiboken 6.12.0 by The Qt Company and contributors. The Qt libraries and Python bindings are dynamically loaded, unmodified, under the LGPL version 3. License texts are included in LGPL-3.txt and GPL-3.txt.
+Qt source archives: https://download.qt.io/archive/qt/6.12/6.12.0/submodules/
+Bindings: https://code.qt.io/cgit/pyside/pyside-setup.git/
+The Windows runtime includes Microsoft Visual C++ runtime components as provided with the corresponding redistributable packages.
+Replacement: run start.py from the supplied source with a compatible replacement PySide6 installation. Use build.py --full to assemble a new executable with compatible library replacements. No restrictions are imposed on debugging such modifications.
+The app uses locally installed Windows fonts. The project uses original UI code and includes no third-party visual templates.
