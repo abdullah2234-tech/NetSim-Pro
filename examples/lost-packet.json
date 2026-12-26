@@ -1,0 +1,25 @@
+{
+  "version": 3,
+  "config": {
+    "protocol": "Selective Repeat",
+    "size": 15,
+    "mss": 3,
+    "message": "NetSim workshop",
+    "source": 50001,
+    "dest": 8080,
+    "window": 5,
+    "rwnd": 8,
+    "capacity": 16,
+    "delay": 40,
+    "timeout": 125,
+    "loss": 0,
+    "corrupt": 0,
+    "ackloss": 0,
+    "ackbad": 0,
+    "fault": "Drop data",
+    "target": 3,
+    "seed": 71
+  },
+  "position": 11,
+  "saved": "25 Dec, 23:12"
+}
